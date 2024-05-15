@@ -1,4 +1,4 @@
-# tl;dr recommendations
+# tl;dr summary
 - Start fresh with Ubuntu Server installed on an old, barely-used machine you have around the house
 - Follow the Linux install instructions for whatever services you want to try
 - **Do not** make the server your source-of-truth for anything until you are extremely comfortable. **Always** copy files in and keep backups elsewhere.
