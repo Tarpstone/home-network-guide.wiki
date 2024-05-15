@@ -1,4 +1,4 @@
-### Background (with bonus personal ramblings)
+# Background (with bonus personal ramblings)
 Looking back on my history with computers, I realize now that I've managed to do very little experimentation with home servers and networking, which I find to be a glaring hole in my resume. There are a million+ different directions you can take a home server in, but as time goes on we're becoming more and more spoiled with options to avoid going down the self-hosted, time-to-learn-networking rabbit hole. My networking familiarity timeline looks something like this:
 
 - I started using computers in the late 90s, but this was mostly for games (so the closest I got to programming was probably Neopets or MySpace HTML/CSS - networking wasn't in the picture yet, just floppies and AOL)
